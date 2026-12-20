@@ -27,7 +27,7 @@ Onionz Pro opens onion sites over Tor, on the engine Tor Browser uses. Pages loa
 
 ### Locking
 
-- **PIN vault:** A 6 to 16 digit PIN, hardened with Argon2id and sealed by your phone's security chip, with optional fingerprint unlock.
+- **PIN vault:** A 6 to 16 digit PIN, hardened with Argon2id. The vault file is sealed with a key held in Android's Keystore. Optional fingerprint unlock.
 - **App lock:** Or use your fingerprint or screen lock to open the app.
 
 ### For beginners
