@@ -21,14 +21,16 @@ Onionz Pro opens onion sites over Tor, on the engine Tor Browser uses. Pages loa
 ### Your private library
 
 - **Favourites and notes:** Saved onion addresses with your own notes, encrypted on the phone.
-- **Offline archive:** Save a page, or crawl up to 50 pages of one onion site, and read the text later without going online.
+- **Offline archive:** Save a page, or let the crawler follow onion links from sites you choose, keeping to each site's robots rules. Search the saved text and discovered links without going online.
+- **Crawl controls:** Adjustable limits, a queue you can pause, reorder or clear, and optional background crawling while charging.
 - **Private downloads:** Files stay encrypted inside the app, with a preview for text and pictures.
 - **History only if you want it:** Off unless you switch it on, and cleared in one tap.
 
 ### Locking
 
-- **PIN vault:** A 6 to 16 digit PIN, hardened with Argon2id. The vault file is sealed with a key held in Android's Keystore. Optional fingerprint unlock.
-- **App lock:** Or use your fingerprint or screen lock to open the app.
+- **PIN or password vault:** Hardened with Argon2id and tied to a secret in your phone's secure hardware, so it can't be guessed off the phone. Optional fingerprint unlock.
+- **App lock:** Or use your fingerprint or screen lock. Without a PIN, your saved data is locked to your screen lock.
+- **VPN guard:** Off, Polite notice or Strict, with pause when the VPN drops.
 
 ### For beginners
 
