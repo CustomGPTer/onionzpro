@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and 12 use the colour icon. The Android 13 variant supplies the themed layer. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="MonochromeLauncherIcon">
+    <background android:drawable="@color/background" />
+    <foreground android:drawable="@drawable/onionz_mark" />
+</adaptive-icon>

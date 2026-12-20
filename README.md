@@ -6,6 +6,31 @@
 
 <p align="center"><a href="https://torusapps.com/onionzpro/"><b>Download Onionz Pro APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/onionzpro/privacy/">Privacy policy</a></p>
 
+## Open source
+
+Onionz Pro is free and open source under the [GNU GPL version 3](LICENSE), with the additional terms in [NOTICE](NOTICE). Anyone can read the code, check what it does and build it themselves.
+
+- **Source code:** the [`OnionzPro/`](OnionzPro/) folder.
+- **How it is secured:** [SECURITY.md](SECURITY.md) explains what it protects against and how.
+- **Every release is checked:** the [Verify release](../../actions/workflows/verify.yml) workflow builds Onionz Pro from this code and confirms the published APK matches it file for file (apart from its signature).
+- **Forks are welcome,** but they must keep the credit "Based on Onionz Pro by Jonathan Jackson – torusapps.com" in their About screen, use their own name and icon, and stay under GPL-3.0.
+- **Questions and ideas:** [Torus Apps community](https://github.com/CustomGPTer/torus-community/discussions).
+
+### Build it yourself
+
+JDK 21 and the Android SDK:
+
+```
+cd OnionzPro
+echo "sdk.dir=/path/to/android-sdk" > local.properties
+./gradlew assembleRelease
+python3 ../.github/verify_apk.py OnionzPro.apk build/onionzpro/aarch64/OnionzPro_1.2.4_arm64-v8a_unsigned.apk
+```
+
+Without the signing files the build is left unsigned. The last line compares your build with an APK downloaded from torusapps.com or the Releases page.
+
+The build downloads Tor Browser 16.0.4 for Android from torproject.org and checks its SHA-256 before using it (see `ENGINE.md`).
+
 ## Security and privacy at a glance
 
 - **Tor built in, checked before anything loads.** Pages open only once Tor is connected and the route has been checked.

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.83" android:scaleY="0.83"
+        android:pivotX="54" android:pivotY="54" android:translateY="-3">
+        <path android:strokeColor="#F6CD64" android:strokeWidth="4.5"
+            android:strokeLineJoin="round" android:fillColor="#00000000"
+            android:pathData="M54,20C52,35 27,39 27,59C27,76 39,87 54,87C69,87 81,76 81,59C81,39 56,35 54,20ZM54,37C50,47 40,49 40,61C40,70 46,76 54,76C62,76 68,70 68,61C68,49 58,47 54,37"/>
+    </group>
+    <!-- PRO pill centred under the mark and kept inside the adaptive icon safe zone -->
+    <group android:translateX="-13" android:translateY="-5">
+        <path android:fillColor="#F6CD64" android:pathData="M58,74H76A8,8 0,0 1,76,90H58A8,8 0,0 1,58,74Z"/>
+        <path android:strokeColor="#16120B" android:strokeWidth="1.25" android:strokeLineCap="round"
+            android:strokeLineJoin="round" android:fillColor="#00000000"
+            android:pathData="M56.7,85.2V78.8H59.3Q62.2,78.8 62.2,80.9Q62.2,83 59.3,83H56.7M64.2,85.2V78.8H66.8Q69.7,78.8 69.7,80.9Q69.7,83 66.8,83H64.2M67.2,83L69.9,85.2M75.4,78.8Q72.3,78.8 72.3,82Q72.3,85.2 75.4,85.2Q78.5,85.2 78.5,82Q78.5,78.8 75.4,78.8Z"/>
+    </group>
+</vector>
