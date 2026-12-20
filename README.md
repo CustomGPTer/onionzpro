@@ -6,6 +6,16 @@
 
 <p align="center"><a href="https://torusapps.com/onionzpro/"><b>Download Onionz Pro APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/onionzpro/privacy/">Privacy policy</a></p>
 
+## Security and privacy at a glance
+
+- **Tor built in, checked before anything loads.** Pages open only once Tor is connected and the route has been checked.
+- **Each tab locked to its own site.** Pages and their parts come only from the onion site you opened, and scripts are blocked in Strict mode.
+- **PIN or password hardened with Argon2id** and tied to a secret in your phone's secure hardware, so it can't be guessed off the phone.
+- **Everything you keep is encrypted.** Favourites, notes, the offline archive and downloads stay encrypted on the phone.
+- **Private keypad.** Type into websites with Onionz Pro's own keypad instead of your phone's keyboard, so it can't see what you type.
+- **One tap to end a session.** Closes every tab and clears what the browser held. History is off unless you switch it on.
+- **Checked, not claimed.** No adverts, no analytics, no crash reports, no account, and unencrypted traffic blocked. The [X-ray on torusapps.com](https://torusapps.com/onionzpro/) gives Onionz Pro a privacy score of 89.
+
 ## About Onionz Pro
 
 Onionz Pro opens onion sites over Tor, on the engine Tor Browser uses. Pages load only once Tor is connected and the route has been checked, each tab is kept to the site it opened, and ending a session closes the tabs and clears what the browser held.
