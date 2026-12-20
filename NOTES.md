@@ -1,11 +1,8 @@
-Onionz Pro 1.2.3
+Onionz Pro 1.2.4
 
-- Fixed: the app closed when the browser started, for example when opening the onion example in the Start here guide.
-- If the app ever closes unexpectedly, it keeps a crash log on your phone that you can copy and send to the developer. Nothing is sent automatically.
+New
+- Onionz Pro is now open source under the GNU GPL version 3. Anyone can read the code, check what it does and build it themselves: github.com/CustomGPTer/onionzpro
+- Settings > About has an "Open source (GPL-3.0)" button that shows the source code address, and a credit line. Onionz Pro still opens only torusapps.com outside Tor.
+- Each release is now checked automatically against the published source, file for file.
 
-Install over your current version. Do not uninstall first, or your library is lost.
-
-Android 11 or later, 64-bit (ARM64). No adverts, no analytics, no account.
-
-SHA-256 (OnionzPro.apk): 09a360de2008d8620dbdd33ecb9a59570715894b4092a5026742870278da37f8
-Signing certificate SHA-256: 547c1ae842ecae5008e2c4068199cf9291421dff8b574d5a12945c1c26856a13
+Nothing else has changed. Install over your current Onionz Pro to keep everything.
