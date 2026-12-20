@@ -1,0 +1,27 @@
+# Publishes a release whenever a new app file is pushed to the dist branch.
+# VERSION holds the version number and NOTES.md the release notes. GitHub refuses files over 100 MB in a
+# branch, so the app file is kept as OnionzPro.apk.part0, .part1 ... and joined here, then checked against
+# SHA256SUMS before it is published.
+name: Release
+on:
+  push:
+    branches: [dist]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dist
+      - name: Publish the release
+        run: |
+          v="$(tr -d ' \n\r' < VERSION)"
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v is already released"; exit 0; fi
+          cat $(ls OnionzPro.apk.part* | sort -V) > OnionzPro.apk
+          sha256sum -c SHA256SUMS
+          gh release create "v$v" OnionzPro.apk --target main --title "Onionz Pro $v" --notes-file NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}
