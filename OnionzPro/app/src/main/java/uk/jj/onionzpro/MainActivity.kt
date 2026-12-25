@@ -197,8 +197,19 @@ class MainActivity : Activity() {
         }
     }
 
+    private var languageResources: android.content.res.Resources? = null
+
+    /** On-screen text follows the phone, or the language chosen in Settings. */
+    override fun getResources(): android.content.res.Resources = languageResources ?: super.getResources()
+
+    override fun attachBaseContext(base: Context) {
+        super.attachBaseContext(base)
+        languageResources = AppLanguage.resources(base)
+    }
+
     override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {
         super.onConfigurationChanged(newConfig)
+        languageResources = AppLanguage.resources(baseContext)
         if (!showingIntro && !isFinishing && !isDestroyed) render()
     }
 
@@ -1028,6 +1039,18 @@ class MainActivity : Activity() {
             }.setNegativeButton(R.string.cancel, null))
     }
 
+    private fun languageSettings() {
+        val tags = listOf("") + AppLanguage.tags
+        val labels = tags.map { AppLanguage.name(it) ?: getString(R.string.language_automatic) }.toTypedArray()
+        showDialog(AlertDialog.Builder(this).setTitle(R.string.language)
+            .setSingleChoiceItems(labels, tags.indexOf(AppLanguage.choice(this))) { dialog, choice ->
+                dialog.dismiss()
+                AppLanguage.choose(this, tags[choice])
+                languageResources = AppLanguage.resources(baseContext)
+                render()
+            }.setNegativeButton(R.string.cancel, null))
+    }
+
     private fun backgroundSettings() {
         val box = column().apply { setPadding(dp(20), dp(8), dp(20), dp(10)) }
         box.addView(text(getString(R.string.background_explanation), 14f, secondary))
@@ -1174,7 +1197,10 @@ class MainActivity : Activity() {
                 .setPositiveButton(android.R.string.ok, null))
         })
         spacer(body, 14)
-        section(body, getString(R.string.language), getString(R.string.language_system))
+        section(body, getString(R.string.language),
+            AppLanguage.name(AppLanguage.choice(this)) ?: getString(R.string.language_system))
+        body.addView(button(getString(R.string.language_choose)) { languageSettings() })
+        spacer(body, 14)
         title(body, getString(R.string.about))
         val about = card()
         about.addView(text(getString(R.string.app_name), 21f, ivory, true))

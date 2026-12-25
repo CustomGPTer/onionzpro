@@ -368,4 +368,6 @@
     <string name="crash_log_message">This is what went wrong last time. It stays on this phone. Copy it and send it to the developer, then it is deleted.</string>
     <string name="crash_log_copy">Copy</string>
     <string name="crash_log_dismiss">Delete</string>
+    <string name="language_automatic">Automatic (phone language)</string>
+    <string name="language_choose">Choose language</string>
 </resources>

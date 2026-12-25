@@ -1,8 +1,8 @@
-# Onionz Pro 1.2.4
+# Onionz Pro 1.2.5
 
 Author: Jonathan Jackson
 
-Onionz Pro is an Android application based on Onionz Web. It uses package `uk.jj.onionzpro`, version name `1.2.4`, version code `15`, minimum Android 11 (API 30), and target Android 16 (API 36). The main app is written in Kotlin. A small Java adapter connects the app to Tor-patched GeckoView.
+Onionz Pro is an Android application based on Onionz Web. It uses package `uk.jj.onionzpro`, version name `1.2.5`, version code `16`, minimum Android 11 (API 30), and target Android 16 (API 36). The main app is written in Kotlin. A small Java adapter connects the app to Tor-patched GeckoView.
 
 ## Build
 
@@ -30,6 +30,6 @@ The output from the module's `:app:assembleRelease` step contains the app part o
 - The page and saved-text storage sliders each have an independent Unlimited setting. The per-site budget, crawler depth, response size and free-space reserve still apply. When a finite page budget is reached, the saved results and pending queue remain available. Start the next batch to resume. At the saved-text limit or free-space reserve, stored text can be cleared or the limit can be raised before resuming. Background crawling, remembered JavaScript and external download export are opt-in.
 - VPN guarding uses Android's local network state. Settings include notice or strict mode, pause after a VPN drops, a VPN requirement, Wi-Fi only and a shortcut to Android's VPN controls. The app continues to use Tor for onion destinations.
 - App-owned fields use the built-in keypad, including local Pinyin composition. In an onion web form, tap a text field, then select Private website keypad from the browsing controls. The device keyboard input connection is disabled for the browsing surface. Confirmed input requires the same editable field, tab, destination and route generation.
-- Built-in English and Simplified Chinese resources follow the Android language, including the beginner guide and the Privacy by design launch tagline.
+- Built-in English, Simplified Chinese, German, Spanish, French, Portuguese (Brazil), Russian and Hindi resources follow the Android language or the choice in Settings > Language, including the beginner guide and the Privacy by design launch tagline.
 
 See [ENGINE.md](ENGINE.md) for build provenance and [VALIDATION.md](VALIDATION.md) for the exact test coverage and the release checks still pending.

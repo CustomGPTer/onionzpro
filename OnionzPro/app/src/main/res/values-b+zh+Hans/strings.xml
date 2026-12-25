@@ -366,4 +366,6 @@
     <string name="crash_log_message">这是上次出错的详情，只保存在本机。复制后发送给开发者，之后会被删除。</string>
     <string name="crash_log_copy">复制</string>
     <string name="crash_log_dismiss">删除</string>
+    <string name="language_automatic">自动（跟随手机语言）</string>
+    <string name="language_choose">选择语言</string>
 </resources>
