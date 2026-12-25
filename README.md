@@ -24,7 +24,7 @@ JDK 21 and the Android SDK:
 cd OnionzPro
 echo "sdk.dir=/path/to/android-sdk" > local.properties
 ./gradlew assembleRelease
-python3 ../.github/verify_apk.py OnionzPro.apk build/onionzpro/aarch64/OnionzPro_1.2.5_arm64-v8a_unsigned.apk
+python3 ../.github/verify_apk.py OnionzPro.apk build/onionzpro/aarch64/OnionzPro_1.2.6_arm64-v8a_unsigned.apk
 ```
 
 Without the signing files the build is left unsigned. The last line compares your build with an APK downloaded from torusapps.com or the Releases page.

@@ -1,8 +1,8 @@
-# Onionz Pro 1.2.5
+# Onionz Pro 1.2.6
 
 Author: Jonathan Jackson
 
-Onionz Pro is an Android application based on Onionz Web. It uses package `uk.jj.onionzpro`, version name `1.2.5`, version code `16`, minimum Android 11 (API 30), and target Android 16 (API 36). The main app is written in Kotlin. A small Java adapter connects the app to Tor-patched GeckoView.
+Onionz Pro is an Android application based on Onionz Web. It uses package `uk.jj.onionzpro`, version name `1.2.6`, version code `17`, minimum Android 11 (API 30), and target Android 16 (API 36). The main app is written in Kotlin. A small Java adapter connects the app to Tor-patched GeckoView.
 
 ## Build
 

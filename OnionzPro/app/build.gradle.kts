@@ -14,8 +14,8 @@ android {
         applicationId = "uk.jj.onionzpro"
         minSdk = 30
         targetSdk = 36
-        versionCode = 16
-        versionName = "1.2.5"
+        versionCode = 17
+        versionName = "1.2.6"
     }
 
     compileOptions {

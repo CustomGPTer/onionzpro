@@ -1,9 +1,10 @@
-# Onionz Pro 1.2.5 verification
+# Onionz Pro 1.2.6 verification
 
-25 December 2026. Package `uk.jj.onionzpro`, version code 16.
+25 December 2026. Package `uk.jj.onionzpro`, version code 17.
 
 ## Changes checked in this release
 
+- 1.2.6: the same app as 1.2.5, built from a clean copy of the published source so the release check matches file for file.
 - 1.2.5: adds German, Spanish, French, Portuguese (Brazil), Russian and Hindi, and a Language setting. No other change.
 - 1.2.4: adds the Open source (GPL-3.0) button and credit line to About. No other change.
 - 1.2.3: fixes the crash when the browser starts. The APK composition stripped R8 helper stubs that the kept engine code calls (for example Process.isIsolated and Application.getProcessName via ProcessUtils$$ExternalSyntheticApiModelOutline0). Those stubs now stay, and tests/check_helpers.py fails the build if any referenced helper is missing.
